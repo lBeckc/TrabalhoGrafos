@@ -1,1 +1,0 @@
-/usr/bin/c++ CMakeFiles/testarTADSolucao.dir/testes/testarTADSolucao.cpp.o CMakeFiles/testarTADSolucao.dir/src/Solucao.cpp.o -o testarTADSolucao 

@@ -1,1 +1,0 @@
-/usr/bin/c++ CMakeFiles/TestarGrafo.dir/testes/testarTADGrafo.cpp.o CMakeFiles/TestarGrafo.dir/src/Grafo.cpp.o -o TestarGrafo 
