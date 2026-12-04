@@ -9,7 +9,7 @@ class Grafo {
         vector<pair<int, int>> listaArestas;
 
         // o vizinho de cada vértice senod armazenado
-        vector<vector<int>> vadjacente; 
+        vector<vector<int>> vAdjacente; 
 
         // verificando se o vértice existe no grafo
         void validarVertice(int v) const;
