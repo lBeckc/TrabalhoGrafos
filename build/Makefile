@@ -117,24 +117,37 @@ depend:
 .PHONY : depend
 
 #=============================================================================
-# Target rules for targets named TrabalhoGrafos
+# Target rules for targets named testarTADGrafo
 
 # Build rule for target.
-TrabalhoGrafos: cmake_check_build_system
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 TrabalhoGrafos
-.PHONY : TrabalhoGrafos
+testarTADGrafo: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 testarTADGrafo
+.PHONY : testarTADGrafo
 
 # fast build rule for target.
-TrabalhoGrafos/fast:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/TrabalhoGrafos.dir/build.make CMakeFiles/TrabalhoGrafos.dir/build
-.PHONY : TrabalhoGrafos/fast
+testarTADGrafo/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/testarTADGrafo.dir/build.make CMakeFiles/testarTADGrafo.dir/build
+.PHONY : testarTADGrafo/fast
+
+#=============================================================================
+# Target rules for targets named testarTADSolucao
+
+# Build rule for target.
+testarTADSolucao: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 testarTADSolucao
+.PHONY : testarTADSolucao
+
+# fast build rule for target.
+testarTADSolucao/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/testarTADSolucao.dir/build.make CMakeFiles/testarTADSolucao.dir/build
+.PHONY : testarTADSolucao/fast
 
 src/Grafo.o: src/Grafo.cpp.o
 .PHONY : src/Grafo.o
 
 # target to build an object file
 src/Grafo.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/TrabalhoGrafos.dir/build.make CMakeFiles/TrabalhoGrafos.dir/src/Grafo.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/testarTADGrafo.dir/build.make CMakeFiles/testarTADGrafo.dir/src/Grafo.cpp.o
 .PHONY : src/Grafo.cpp.o
 
 src/Grafo.i: src/Grafo.cpp.i
@@ -142,7 +155,7 @@ src/Grafo.i: src/Grafo.cpp.i
 
 # target to preprocess a source file
 src/Grafo.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/TrabalhoGrafos.dir/build.make CMakeFiles/TrabalhoGrafos.dir/src/Grafo.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/testarTADGrafo.dir/build.make CMakeFiles/testarTADGrafo.dir/src/Grafo.cpp.i
 .PHONY : src/Grafo.cpp.i
 
 src/Grafo.s: src/Grafo.cpp.s
@@ -150,32 +163,80 @@ src/Grafo.s: src/Grafo.cpp.s
 
 # target to generate assembly for a file
 src/Grafo.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/TrabalhoGrafos.dir/build.make CMakeFiles/TrabalhoGrafos.dir/src/Grafo.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/testarTADGrafo.dir/build.make CMakeFiles/testarTADGrafo.dir/src/Grafo.cpp.s
 .PHONY : src/Grafo.cpp.s
 
-src/main.o: src/main.cpp.o
-.PHONY : src/main.o
+src/Solucao.o: src/Solucao.cpp.o
+.PHONY : src/Solucao.o
 
 # target to build an object file
-src/main.cpp.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/TrabalhoGrafos.dir/build.make CMakeFiles/TrabalhoGrafos.dir/src/main.cpp.o
-.PHONY : src/main.cpp.o
+src/Solucao.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/testarTADSolucao.dir/build.make CMakeFiles/testarTADSolucao.dir/src/Solucao.cpp.o
+.PHONY : src/Solucao.cpp.o
 
-src/main.i: src/main.cpp.i
-.PHONY : src/main.i
+src/Solucao.i: src/Solucao.cpp.i
+.PHONY : src/Solucao.i
 
 # target to preprocess a source file
-src/main.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/TrabalhoGrafos.dir/build.make CMakeFiles/TrabalhoGrafos.dir/src/main.cpp.i
-.PHONY : src/main.cpp.i
+src/Solucao.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/testarTADSolucao.dir/build.make CMakeFiles/testarTADSolucao.dir/src/Solucao.cpp.i
+.PHONY : src/Solucao.cpp.i
 
-src/main.s: src/main.cpp.s
-.PHONY : src/main.s
+src/Solucao.s: src/Solucao.cpp.s
+.PHONY : src/Solucao.s
 
 # target to generate assembly for a file
-src/main.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/TrabalhoGrafos.dir/build.make CMakeFiles/TrabalhoGrafos.dir/src/main.cpp.s
-.PHONY : src/main.cpp.s
+src/Solucao.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/testarTADSolucao.dir/build.make CMakeFiles/testarTADSolucao.dir/src/Solucao.cpp.s
+.PHONY : src/Solucao.cpp.s
+
+testes/testarTADGrafo.o: testes/testarTADGrafo.cpp.o
+.PHONY : testes/testarTADGrafo.o
+
+# target to build an object file
+testes/testarTADGrafo.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/testarTADGrafo.dir/build.make CMakeFiles/testarTADGrafo.dir/testes/testarTADGrafo.cpp.o
+.PHONY : testes/testarTADGrafo.cpp.o
+
+testes/testarTADGrafo.i: testes/testarTADGrafo.cpp.i
+.PHONY : testes/testarTADGrafo.i
+
+# target to preprocess a source file
+testes/testarTADGrafo.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/testarTADGrafo.dir/build.make CMakeFiles/testarTADGrafo.dir/testes/testarTADGrafo.cpp.i
+.PHONY : testes/testarTADGrafo.cpp.i
+
+testes/testarTADGrafo.s: testes/testarTADGrafo.cpp.s
+.PHONY : testes/testarTADGrafo.s
+
+# target to generate assembly for a file
+testes/testarTADGrafo.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/testarTADGrafo.dir/build.make CMakeFiles/testarTADGrafo.dir/testes/testarTADGrafo.cpp.s
+.PHONY : testes/testarTADGrafo.cpp.s
+
+testes/testarTADSolucao.o: testes/testarTADSolucao.cpp.o
+.PHONY : testes/testarTADSolucao.o
+
+# target to build an object file
+testes/testarTADSolucao.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/testarTADSolucao.dir/build.make CMakeFiles/testarTADSolucao.dir/testes/testarTADSolucao.cpp.o
+.PHONY : testes/testarTADSolucao.cpp.o
+
+testes/testarTADSolucao.i: testes/testarTADSolucao.cpp.i
+.PHONY : testes/testarTADSolucao.i
+
+# target to preprocess a source file
+testes/testarTADSolucao.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/testarTADSolucao.dir/build.make CMakeFiles/testarTADSolucao.dir/testes/testarTADSolucao.cpp.i
+.PHONY : testes/testarTADSolucao.cpp.i
+
+testes/testarTADSolucao.s: testes/testarTADSolucao.cpp.s
+.PHONY : testes/testarTADSolucao.s
+
+# target to generate assembly for a file
+testes/testarTADSolucao.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/testarTADSolucao.dir/build.make CMakeFiles/testarTADSolucao.dir/testes/testarTADSolucao.cpp.s
+.PHONY : testes/testarTADSolucao.cpp.s
 
 # Help Target
 help:
@@ -185,13 +246,20 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
-	@echo "... TrabalhoGrafos"
+	@echo "... testarTADGrafo"
+	@echo "... testarTADSolucao"
 	@echo "... src/Grafo.o"
 	@echo "... src/Grafo.i"
 	@echo "... src/Grafo.s"
-	@echo "... src/main.o"
-	@echo "... src/main.i"
-	@echo "... src/main.s"
+	@echo "... src/Solucao.o"
+	@echo "... src/Solucao.i"
+	@echo "... src/Solucao.s"
+	@echo "... testes/testarTADGrafo.o"
+	@echo "... testes/testarTADGrafo.i"
+	@echo "... testes/testarTADGrafo.s"
+	@echo "... testes/testarTADSolucao.o"
+	@echo "... testes/testarTADSolucao.i"
+	@echo "... testes/testarTADSolucao.s"
 .PHONY : help
 
 

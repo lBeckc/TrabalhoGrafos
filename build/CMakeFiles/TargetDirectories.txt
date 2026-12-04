@@ -1,3 +1,4 @@
-/media/luis/Novo volume/UFJF/Grafos/TrabalhoGrafos/build/CMakeFiles/TrabalhoGrafos.dir
+/media/luis/Novo volume/UFJF/Grafos/TrabalhoGrafos/build/CMakeFiles/testarTADGrafo.dir
+/media/luis/Novo volume/UFJF/Grafos/TrabalhoGrafos/build/CMakeFiles/testarTADSolucao.dir
 /media/luis/Novo volume/UFJF/Grafos/TrabalhoGrafos/build/CMakeFiles/edit_cache.dir
 /media/luis/Novo volume/UFJF/Grafos/TrabalhoGrafos/build/CMakeFiles/rebuild_cache.dir

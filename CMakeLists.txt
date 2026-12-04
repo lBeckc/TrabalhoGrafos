@@ -12,4 +12,11 @@ include_directories(include)
 
 file(GLOB SOURCES "src/*.cpp")
 
-add_executable(TrabalhoGrafos ${SOURCES})
+# add_executable(TrabalhoGrafos ${SOURCES})
+
+# infelizmente caminhos n cmake nao tem 3 pontos 
+
+#TESTES: 
+ 
+add_executable(testarTADGrafo testes/testarTADGrafo.cpp src/Grafo.cpp)
+add_executable(testarTADSolucao testes/testarTADSolucao.cpp src/Solucao.cpp)
