@@ -57,10 +57,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = "/media/luis/Novo volume/UFJF/Grafos/TrabalhoGrafos/TrabalhoGrafos"
+CMAKE_SOURCE_DIR = "/media/luis/Novo volume/UFJF/Grafos/TrabalhoGrafos"
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = "/media/luis/Novo volume/UFJF/Grafos/TrabalhoGrafos/TrabalhoGrafos/build"
+CMAKE_BINARY_DIR = "/media/luis/Novo volume/UFJF/Grafos/TrabalhoGrafos/build"
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -87,9 +87,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start "/media/luis/Novo volume/UFJF/Grafos/TrabalhoGrafos/TrabalhoGrafos/build/CMakeFiles" "/media/luis/Novo volume/UFJF/Grafos/TrabalhoGrafos/TrabalhoGrafos/build//CMakeFiles/progress.marks"
+	$(CMAKE_COMMAND) -E cmake_progress_start "/media/luis/Novo volume/UFJF/Grafos/TrabalhoGrafos/build/CMakeFiles" "/media/luis/Novo volume/UFJF/Grafos/TrabalhoGrafos/build//CMakeFiles/progress.marks"
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start "/media/luis/Novo volume/UFJF/Grafos/TrabalhoGrafos/TrabalhoGrafos/build/CMakeFiles" 0
+	$(CMAKE_COMMAND) -E cmake_progress_start "/media/luis/Novo volume/UFJF/Grafos/TrabalhoGrafos/build/CMakeFiles" 0
 .PHONY : all
 
 # The main clean target
@@ -129,6 +129,30 @@ TrabalhoGrafos/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/TrabalhoGrafos.dir/build.make CMakeFiles/TrabalhoGrafos.dir/build
 .PHONY : TrabalhoGrafos/fast
 
+src/Grafo.o: src/Grafo.cpp.o
+.PHONY : src/Grafo.o
+
+# target to build an object file
+src/Grafo.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/TrabalhoGrafos.dir/build.make CMakeFiles/TrabalhoGrafos.dir/src/Grafo.cpp.o
+.PHONY : src/Grafo.cpp.o
+
+src/Grafo.i: src/Grafo.cpp.i
+.PHONY : src/Grafo.i
+
+# target to preprocess a source file
+src/Grafo.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/TrabalhoGrafos.dir/build.make CMakeFiles/TrabalhoGrafos.dir/src/Grafo.cpp.i
+.PHONY : src/Grafo.cpp.i
+
+src/Grafo.s: src/Grafo.cpp.s
+.PHONY : src/Grafo.s
+
+# target to generate assembly for a file
+src/Grafo.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/TrabalhoGrafos.dir/build.make CMakeFiles/TrabalhoGrafos.dir/src/Grafo.cpp.s
+.PHONY : src/Grafo.cpp.s
+
 src/main.o: src/main.cpp.o
 .PHONY : src/main.o
 
@@ -162,6 +186,9 @@ help:
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
 	@echo "... TrabalhoGrafos"
+	@echo "... src/Grafo.o"
+	@echo "... src/Grafo.i"
+	@echo "... src/Grafo.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"

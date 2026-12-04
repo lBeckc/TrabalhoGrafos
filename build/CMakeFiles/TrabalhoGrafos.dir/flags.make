@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I"/media/luis/Novo volume/UFJF/Grafos/TrabalhoGrafos/TrabalhoGrafos/include"
+CXX_INCLUDES = -I"/media/luis/Novo volume/UFJF/Grafos/TrabalhoGrafos/include"
 
 CXX_FLAGS = -std=gnu++17
 

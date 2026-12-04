@@ -1,1 +1,1 @@
-/usr/bin/c++ CMakeFiles/TrabalhoGrafos.dir/src/main.cpp.o -o TrabalhoGrafos 
+/usr/bin/c++ CMakeFiles/TrabalhoGrafos.dir/src/Grafo.cpp.o CMakeFiles/TrabalhoGrafos.dir/src/main.cpp.o -o TrabalhoGrafos 

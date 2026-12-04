@@ -1,4 +1,6 @@
 file(REMOVE_RECURSE
+  "CMakeFiles/TrabalhoGrafos.dir/src/Grafo.cpp.o"
+  "CMakeFiles/TrabalhoGrafos.dir/src/Grafo.cpp.o.d"
   "CMakeFiles/TrabalhoGrafos.dir/src/main.cpp.o"
   "CMakeFiles/TrabalhoGrafos.dir/src/main.cpp.o.d"
   "TrabalhoGrafos"

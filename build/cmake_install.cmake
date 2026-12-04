@@ -1,4 +1,4 @@
-# Install script for directory: /media/luis/Novo volume/UFJF/Grafos/TrabalhoGrafos/TrabalhoGrafos
+# Install script for directory: /media/luis/Novo volume/UFJF/Grafos/TrabalhoGrafos
 
 # Set the install prefix
 if(NOT DEFINED CMAKE_INSTALL_PREFIX)
@@ -50,5 +50,5 @@ endif()
 
 string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-file(WRITE "/media/luis/Novo volume/UFJF/Grafos/TrabalhoGrafos/TrabalhoGrafos/build/${CMAKE_INSTALL_MANIFEST}"
+file(WRITE "/media/luis/Novo volume/UFJF/Grafos/TrabalhoGrafos/build/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
