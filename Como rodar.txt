@@ -1,0 +1,35 @@
+INSTRUCOES DE COMPILACAO E EXECUCAO (AMBIENTE LINUX)
+
+1. Dependencias (caso o sistema nao tenha g++, make ou unzip instalados)
+
+  sudo apt update
+  sudo apt install -y g++ make unzip
+
+2. Preparacao das instancias
+Extraia as instancias via linha de comando:
+
+  unzip w98s4tvfn8-1.zip -d instancias
+
+3. Compilacao
+Na raiz do diretorio do projeto, compile utilizando o Makefile:
+
+  make
+
+Caso o comando "make" nao esteja funcionando, rodar usando g++ diretamente:
+
+  g++ -O3 -Wall main.cpp Grafo.cpp Solucao.cpp MaxFolhas.cpp -o programa
+
+4. Execucao do algoritmo
+Execute o binario informando o caminho do arquivo da instancia:
+
+  ./programa <caminho_da_instancia>
+
+Exemplo de execucao (Guloso Deterministico):
+
+  ./programa instancias/Existing_Instances/V0030_d10.txt
+
+
+5. Limpeza dos arquivos compilados
+Para remover o executavel gerado:
+
+  make clean
