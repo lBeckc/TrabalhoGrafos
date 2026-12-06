@@ -1,4 +1,6 @@
 #include "MaxFolhas.hpp"
+#include <stdexcept>
+#include <cmath>
 #include <vector>
 
 using namespace std;
@@ -64,4 +66,80 @@ Solucao MaxFolhas::gulosoDeterministico(const Grafo& g) {
     }
 
     return sol;
+}
+
+Solucao MaxFolhas::gulosoRandomizado(const Grafo& g, double alpha) {
+    return Solucao();
+}
+
+
+size_t indiceAleatorio(const vector<double>& pesos) {
+    double somaPesos = 0.0;
+    for (double peso : pesos) {
+        somaPesos += peso;
+    }
+
+    double r = static_cast<double>(rand()) / RAND_MAX * somaPesos;
+    double acumulado = 0.0;
+
+    for (size_t i = 0; i < pesos.size(); ++i) {
+        acumulado += pesos[i];
+        if (r <= acumulado) {
+            return i;
+        }
+    }
+
+    return pesos.size() - 1;
+}
+
+void atualizarProbabilidades(vector<double>& probabilidades, const vector<double>& medias, const int melhorResultado, const double delta = 1.0) {
+
+    vector<double> q(medias.size(), 0.0);
+    double somaQ = 0.0;
+
+    for (size_t i = 0; i < probabilidades.size(); ++i) {
+        q[i] = pow(medias[i] / melhorResultado, delta);
+        somaQ += q[i];
+    }
+
+    for (size_t i = 0; i < probabilidades.size(); ++i) {
+        probabilidades[i] = q[i] / somaQ;
+    }
+}
+
+
+Solucao MaxFolhas::gulosoRadomizadoReativo(const Grafo& g, vector<double> alphas, size_t numIter, size_t bloco, double delta = 1.0) {
+    if (alphas.empty()) {
+        throw invalid_argument("alphas não pode ser vazio.");
+    }
+    if (numIter == 0 || bloco == 0) {
+        throw invalid_argument("numIter e bloco devem ser maiores que zero.");
+    }
+
+    Solucao melhorSolucao(g.quantidadeVertices());
+    int melhorResultado = 0;
+
+    vector<double> probabilidades(alphas.size(), 1.0 / alphas.size());
+    vector<double> medias(alphas.size(), 0.0);
+
+    for (size_t i = 0; i < numIter; ++i) {
+        if (i > 0 && i % bloco == 0) {
+            atualizarProbabilidades(probabilidades, medias, melhorResultado, delta);
+        }
+
+        size_t indice = indiceAleatorio(probabilidades);
+        double alpha = alphas[indice];
+
+        Solucao solTemp = gulosoRandomizado(g, alpha);
+        int resultadoTemp = solTemp.quantidadeFolhas();
+
+        medias[indice] = (medias[indice] * i + resultadoTemp) / (i + 1);
+
+        if (resultadoTemp > melhorResultado) {
+            melhorResultado = resultadoTemp;
+            melhorSolucao = solTemp;
+        }
+    }
+
+    return melhorSolucao;
 }
