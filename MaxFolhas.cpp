@@ -117,10 +117,11 @@ Solucao MaxFolhas::gulosoRadomizadoReativo(const Grafo& g, vector<double> alphas
     }
 
     Solucao melhorSolucao(g.quantidadeVertices());
-    int melhorResultado = 0;
+    int melhorResultado = melhorSolucao.quantidadeFolhas();
 
     vector<double> probabilidades(alphas.size(), 1.0 / alphas.size());
-    vector<double> medias(alphas.size(), 0.0);
+    vector<double> medias(alphas.size(), melhorResultado);
+    vector<size_t> contagens(alphas.size(), 0);
 
     for (size_t i = 0; i < numIter; ++i) {
         if (i > 0 && i % bloco == 0) {
@@ -133,7 +134,9 @@ Solucao MaxFolhas::gulosoRadomizadoReativo(const Grafo& g, vector<double> alphas
         Solucao solTemp = gulosoRandomizado(g, alpha);
         int resultadoTemp = solTemp.quantidadeFolhas();
 
-        medias[indice] = (medias[indice] * i + resultadoTemp) / (i + 1);
+        size_t n = contagens[indice];
+        medias[indice] = (medias[indice] * n + resultadoTemp) / static_cast<double>(n + 1);
+        contagens[indice]++;
 
         if (resultadoTemp > melhorResultado) {
             melhorResultado = resultadoTemp;
