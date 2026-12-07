@@ -6,6 +6,7 @@
 #include <queue>
 #include <chrono>
 #include <iomanip>
+#include <cstdlib>
 #include "Grafo.hpp"
 #include "Solucao.hpp"
 #include "MaxFolhas.hpp"
@@ -106,6 +107,11 @@ int main(int argc, char* argv[]) {
         cin >> opcao;
 
         auto t0 = chrono::high_resolution_clock::now();
+		
+		unsigned int semente = static_cast<unsigned int>(
+			chrono::high_resolution_clock::now().time_since_epoch().count()
+		);
+		srand(semente);
 
         switch (opcao) {
             case 1:

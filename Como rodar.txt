@@ -19,25 +19,21 @@ Caso o comando "make" nao esteja funcionando, rodar usando g++ diretamente:
 
   g++ -O3 -Wall main.cpp Grafo.cpp Solucao.cpp MaxFolhas.cpp -o programa
 
-4. Execucao do algoritmo
-Execute o binario informando o caminho do arquivo da instancia:
+4. Execucao (rodar direto no bash)
 
-  ./programa <caminho_da_instancia>
+Guloso Deterministico:
+  echo "1" | ./programa instancias/Existing_Instances/V0030_d10.txt
 
-Exemplo de execucao (Guloso Deterministico):
+Guloso Randomizado (alpha = 0.3, 100 construcoes):
+  echo "2 0.3 100" | ./programa instancias/Existing_Instances/V0030_d10.txt
 
-  ./programa instancias/Existing_Instances/V0030_d10.txt
+Guloso Randomizado Reativo (5 alphas: 0.1 0.2 0.3 0.4 0.5, 300 iteracoes, bloco = 30):
+  echo "3 5 0.1 0.2 0.3 0.4 0.5 300 30" | ./programa instancias/Existing_Instances/V0030_d10.txt
+
+(Para testar outra instancia, basta substituir o caminho do arquivo .txt no final do comando.)
 
 
 5. Limpeza dos arquivos compilados
 Para remover o executavel gerado:
 
   make clean
-
-
-Parâmetros do reativo : 
-g: grafo de entrada.
-alphas: conjunto de valores de alpha.
-numIter: número total de construções.
-bloco: quantidade de construções realizadas antes de atualizar as probabilidades.
-delta: parâmetro usado no cálculo das probabilidades.
