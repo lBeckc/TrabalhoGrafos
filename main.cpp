@@ -82,10 +82,61 @@ int main(int argc, char* argv[]) {
     }
     file.close();
 
+    //MaxFolhas solver;
+
+    // auto t0 = chrono::high_resolution_clock::now();
+
+    // Solucao sol = solver.gulosoDeterministico(g);
+    
+    // reaizando teste de funcionamento do randomizado
+    // com a instancia dada, alpha e o numero de interações.
+    // Solucao sol = solver.gulosoRandomizado(g, 0.5, 30);
+
+    // INTERFACE 
     MaxFolhas solver;
 
-    auto t0 = chrono::high_resolution_clock::now();
-    Solucao sol = solver.gulosoDeterministico(g);
+        int opcao;
+        Solucao sol(g.quantidadeVertices());
+
+        cout << "\n===== MAXIMUM LEAF SPANNING TREE =====\n";
+        cout << "1 - Guloso deterministico\n";
+        cout << "2 - Guloso randomizado\n";
+        cout << "3 - Guloso randomizado reativo\n";
+        cout << "Escolha o algoritmo: ";
+        cin >> opcao;
+
+        auto t0 = chrono::high_resolution_clock::now();
+
+        switch (opcao) {
+            case 1:
+                sol = solver.gulosoDeterministico(g);
+                break;
+
+            case 2: {
+                double alpha;
+                int numIter;
+
+                cout << "Informe o alpha: ";
+                cin >> alpha;
+
+                cout << "Informe o numero de construcoes: ";
+                cin >> numIter;
+
+                sol = solver.gulosoRandomizado(g, alpha, numIter);
+                break;
+            }
+
+            case 3:
+                // Implementaremos os parametros do reativo posteriormente.
+                sol = solver.gulosoRadomizadoReativo(g, {0.2, 0.5, 0.8}, 300, 30, 1.0);
+                break;
+
+            default:
+                cerr << "Opcao invalida!\n";
+                return 1;
+        }
+
+    
     auto t1 = chrono::high_resolution_clock::now();
     double tempoMs = chrono::duration<double, milli>(t1 - t0).count();
 
