@@ -126,20 +126,43 @@ int main(int argc, char* argv[]) {
                 break;
             }
 
-            case 3:
-                // Implementaremos os parametros do reativo posteriormente.
-                sol = solver.gulosoRadomizadoReativo(g, {0.2, 0.5, 0.8}, 300, 30, 1.0);
-                break;
+            case 3: {
+
+            int quantidadeAlphas;
+            vector<double> alphas;
+            size_t numIter, bloco;
+
+            cout << "Informe quantos valores de alpha serão usados: ";
+            cin >> quantidadeAlphas;
+
+            for (int i = 0; i < quantidadeAlphas; i++) {
+                double alpha;
+                cout << "Informe o alpha " << i + 1 << ": ";
+                cin >> alpha;
+                alphas.push_back(alpha);
+            }
+
+            cout << "Informe o numero de iteracoes: ";
+            cin >> numIter;
+
+            cout << "Informe o tamanho do bloco: ";
+            cin >> bloco;
+
+            sol = solver.gulosoRadomizadoReativo(g, alphas, numIter, bloco, 1.0);
+            break;
+        }
 
             default:
                 cerr << "Opcao invalida!\n";
                 return 1;
         }
 
-    
+
+    // medição de tempo de execução do algoritmo 
     auto t1 = chrono::high_resolution_clock::now();
     double tempoMs = chrono::duration<double, milli>(t1 - t0).count();
 
+    // verificando as soluções
     bool valida = verificarSolucao(g, sol);
 
     cout << fixed << setprecision(2);

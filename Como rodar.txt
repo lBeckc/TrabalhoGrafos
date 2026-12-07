@@ -33,3 +33,11 @@ Exemplo de execucao (Guloso Deterministico):
 Para remover o executavel gerado:
 
   make clean
+
+
+Parâmetros do reativo : 
+g: grafo de entrada.
+alphas: conjunto de valores de alpha.
+numIter: número total de construções.
+bloco: quantidade de construções realizadas antes de atualizar as probabilidades.
+delta: parâmetro usado no cálculo das probabilidades.
