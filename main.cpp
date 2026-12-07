@@ -98,11 +98,11 @@ int main(int argc, char* argv[]) {
         int opcao;
         Solucao sol(g.quantidadeVertices());
 
-        cout << "\n===== MAXIMUM LEAF SPANNING TREE =====\n";
-        cout << "1 - Guloso deterministico\n";
+        cout << "\n------------ Árvore Geradora de Máximo de Folhas --------------\n";
+        cout << "\n1 - Guloso deterministico\n";
         cout << "2 - Guloso randomizado\n";
         cout << "3 - Guloso randomizado reativo\n";
-        cout << "Escolha o algoritmo: ";
+        cout << "\nEscolha o algoritmo:";
         cin >> opcao;
 
         auto t0 = chrono::high_resolution_clock::now();
@@ -166,12 +166,13 @@ int main(int argc, char* argv[]) {
     bool valida = verificarSolucao(g, sol);
 
     cout << fixed << setprecision(2);
-    cout << "Instancia: " << argv[1]
+    cout << "\nInstancia: " << argv[1]
          << " | V: " << g.quantidadeVertices()
          << " | E: " << g.quantidadeArestas()
          << " | Folhas: " << sol.quantidadeFolhas()
          << " | Valida: " << (valida ? "SIM" : "NAO")
          << " | Tempo: " << tempoMs << " ms\n";
+        
 
     return 0;
 }
