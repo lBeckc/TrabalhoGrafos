@@ -177,6 +177,7 @@ int main(int argc, char* argv[]) {
          << " | E: " << g.quantidadeArestas()
          << " | Folhas: " << sol.quantidadeFolhas()
          << " | Valida: " << (valida ? "SIM" : "NAO")
+		 << " | Semente: " << semente
          << " | Tempo: " << tempoMs << " ms\n";
         
 
